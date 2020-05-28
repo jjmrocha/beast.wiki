@@ -2,5 +2,5 @@ the Beast
 =========
 *Stress testing for RESTful APIs*
 
-* [Installation](Installation)
+* [Installation](https://github.com/jjmrocha/beast/wiki/Installation)
 
