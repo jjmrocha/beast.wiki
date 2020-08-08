@@ -9,5 +9,6 @@
 * [Configuration](https://github.com/jjmrocha/beast/wiki/3.-Configuration)
 * [Templates](https://github.com/jjmrocha/beast/wiki/4.-Templates)
 * [Data Files](https://github.com/jjmrocha/beast/wiki/5.-Data-files)
-* [Example](https://github.com/jjmrocha/beast/wiki/6.-Example)
+* [Output File](https://github.com/jjmrocha/beast/wiki/6.-Output-file)
+* [Example](https://github.com/jjmrocha/beast/wiki/7.-Example)
 
