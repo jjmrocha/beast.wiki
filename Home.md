@@ -1,14 +1,19 @@
-*Stress testing for RESTful APIs*
+*Stress testing for HTTP APIs*
 
-* [Installation](https://github.com/jjmrocha/beast/wiki/1.-Installation)
-* Available commands:
-   * [beast help](https://github.com/jjmrocha/beast/wiki/2.1.-beast-help)
-   * [beast config](https://github.com/jjmrocha/beast/wiki/2.2.-beast-config)
-   * [beast template](https://github.com/jjmrocha/beast/wiki/2.3.-beast-template)
-   * [beast run](https://github.com/jjmrocha/beast/wiki/2.4.-beast-run)
-* [Configuration](https://github.com/jjmrocha/beast/wiki/3.-Configuration)
-* [Templates](https://github.com/jjmrocha/beast/wiki/4.-Templates)
-* [Data Files](https://github.com/jjmrocha/beast/wiki/5.-Data-files)
-* [Output File](https://github.com/jjmrocha/beast/wiki/6.-Output-file)
-* [Example](https://github.com/jjmrocha/beast/wiki/7.-Example)
+The documentation for the Beast moved into the repository, and this wiki is no longer updated.
 
+- [Manual](https://github.com/jjmrocha/beast/blob/master/docs/manual.md): install, commands, templates, data files, the report and a worked example
+- [README](https://github.com/jjmrocha/beast#readme): features, installation and usage
+
+| Old wiki page | Section of the manual |
+|---|---|
+| 1. Installation | [Install](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#install) |
+| 2.1. beast help | [Commands](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#commands) |
+| 2.2. beast config | [beast config](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#beast-config) |
+| 2.3. beast template | [beast template](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#beast-template) |
+| 2.4. beast run | [beast run](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#beast-run) |
+| 3. Configuration | [Configuration](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#configuration) |
+| 4. Templates | [Templates](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#templates) |
+| 5. Data files | [Data files](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#data-files) |
+| 6. Output file | [Output file](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#output-file) |
+| 7. Example | [Worked example](https://github.com/jjmrocha/beast/blob/master/docs/manual.md#worked-example) |
